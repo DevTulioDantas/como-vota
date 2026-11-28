@@ -1,0 +1,55 @@
+{
+  "id": "semana-camara-2026-w48",
+  "tipo": "semana",
+  "status": "enviado",
+  "criado_em": "2026-11-28T21:25:43+00:00",
+  "textos": {
+    "legenda": "🗳️ Como Jefferson Campos (PL-SP) votou essa semana?\n\n• PLP 299/2026 — Ajuste fiscal: NÃO\n• PL 1969/2022 — Chacina de Acari: Estado reconhece responsabilidade: NÃO\n• PL 4887/2023 — Racismo na escola: cria regras para acolher as vítimas: NÃO\n\n\"Não votou\" quer dizer que não há registro de voto. Pode ser licença, viagem oficial ou ausência.\nParlamentar escolhido por rodízio automático entre os que participaram das votações da semana.\n\nSalve para conferir depois. 📌\n🔎 Fontes oficiais:\nPLP 299/2026: https://www.camara.leg.br/propostas-legislativas/2655570\nPL 1969/2022: https://www.camara.leg.br/propostas-legislativas/2332174\nPL 4887/2023: https://www.camara.leg.br/propostas-legislativas/2394518\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+  },
+  "dados": {
+    "casa": "camara",
+    "semana": "SEMANA 48 · 2026",
+    "nome": "Jefferson Campos",
+    "partido": "PL",
+    "uf": "SP",
+    "iniciais": "JC",
+    "cargo": "Deputado(a) federal",
+    "itens": [
+      {
+        "proposicao": "PLP 299/2026",
+        "tema": "Ajuste fiscal",
+        "rotulo": "NÃO",
+        "classe": "Não",
+        "resultado": "RESULTADO",
+        "data": "2026-11-23",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2655570"
+      },
+      {
+        "proposicao": "PL 1969/2022",
+        "tema": "Chacina de Acari: Estado reconhece responsabilidade",
+        "rotulo": "NÃO",
+        "classe": "Não",
+        "resultado": "APROVADA",
+        "data": "2026-11-24",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2332174"
+      },
+      {
+        "proposicao": "PL 4887/2023",
+        "tema": "Racismo na escola: cria regras para acolher as vítimas",
+        "rotulo": "NÃO",
+        "classe": "Não",
+        "resultado": "APROVADA",
+        "data": "2026-11-25",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2394518"
+      }
+    ],
+    "chave": "74273"
+  },
+  "historico": [
+    {
+      "status": "enviado",
+      "em": "2026-11-28T21:25:45+00:00"
+    }
+  ],
+  "demo": false
+}

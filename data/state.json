@@ -20,7 +20,8 @@
     "fria-04-votacao-nominal-simbolica": "enviado",
     "camara-2655570-57": "enviado",
     "camara-2332174-59": "enviado",
-    "camara-2394518-60": "enviado"
+    "camara-2394518-60": "enviado",
+    "semana-camara-2026-w48": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -37,7 +38,8 @@
   },
   "voto_da_semana": {
     "camara": [
-      "204360"
+      "204360",
+      "74273"
     ]
   },
   "frias": {
