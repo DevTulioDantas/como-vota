@@ -21,7 +21,8 @@
     "camara-2655570-57": "enviado",
     "camara-2332174-59": "enviado",
     "camara-2394518-60": "enviado",
-    "semana-camara-2026-w48": "enviado"
+    "semana-camara-2026-w48": "enviado",
+    "fria-bancada-ap-20261202": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -31,7 +32,7 @@
       "votacao-mapa": 3,
       "votacao-pergunta": 2,
       "fria-classico": 3,
-      "fria-salve": 2,
+      "fria-salve": 3,
       "fria-voce-sabia": 2,
       "votacao-placar-na-capa": 2
     }
@@ -52,9 +53,10 @@
     "ufs_feitas": [
       "AC",
       "AL",
-      "AM"
+      "AM",
+      "AP"
     ],
     "reposts": {},
-    "ultima_fonte": "explicador"
+    "ultima_fonte": "bancada"
   }
 }
