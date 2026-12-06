@@ -24,19 +24,21 @@
     "semana-camara-2026-w48": "enviado",
     "fria-bancada-ap-20261202": "enviado",
     "senado-7122": "enviado",
-    "senado-7123": "enviado"
+    "senado-7123": "enviado",
+    "camara-2458742-130": "enviado",
+    "camara-2562481-46": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
-      "votacao-classico": 3,
+      "votacao-classico": 4,
       "votacao-apertado": 3,
       "votacao-mapa": 3,
       "votacao-pergunta": 3,
       "fria-classico": 3,
       "fria-salve": 3,
       "fria-voce-sabia": 2,
-      "votacao-placar-na-capa": 2
+      "votacao-placar-na-capa": 3
     }
   },
   "voto_da_semana": {
