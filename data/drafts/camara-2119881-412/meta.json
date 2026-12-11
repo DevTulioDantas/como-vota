@@ -1,16 +1,33 @@
 {
   "id": "camara-2119881-412",
   "status": "enviado",
-  "criado_em": "2026-12-11T04:47:37+00:00",
+  "criado_em": "2026-12-11T12:33:45+00:00",
   "formato": "votacao-placar-na-capa",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Dispõe sobre a seguridade social, estabelece regras de transição",
-    "resumo": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
-    "fonte_texto": "ementa",
+    "titulo": "Aposentadoria e auxílios: PEC muda regras na Constituição",
+    "resumo": "Para quem recebe, paga ou vai pedir aposentadoria e auxílios, muda regras da seguridade social na Constituição. Também cria regras de transição entre o modelo atual e o novo.",
+    "detalhes": [
+      "Muda regras da seguridade social, que reúne aposentadorias, pensões e auxílios",
+      "Mexe em 8 artigos da Constituição, entre eles os da previdência de servidores e do INSS",
+      "Cria regras de transição entre as regras atuais e as novas",
+      "O texto votado foi a PEC 26/2026, que veio do Senado"
+    ],
+    "chamada": "Aposentadoria e auxílios: e quem você elegeu, como votou?",
+    "gancho": "Você recebe ou vai pedir aposentadoria ou auxílio? Esta PEC muda regras da seguridade social.",
+    "hashtags": [
+      "#Aposentadoria",
+      "#Previdência",
+      "#SeguridadeSocial",
+      "#PEC"
+    ],
+    "publico": "quem recebe ou vai pedir aposentadoria",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "DESTAQUE APROVADO",
-    "legenda": "356 × 116 na Câmara: Dispõe sobre a seguridade social, estabelece regras de transição\n\nAltera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 10/12/2026\n📄 PEC 287/2016 (Proposta de Emenda à Constituição)\n📊 Resultado: Destaque aprovado · SIM 356 × 116 NÃO · Abstenção 3\n⚖️ O governo pediu voto SIM\n\nNesta votação, os deputados votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2119881\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Você recebe ou vai pedir aposentadoria ou auxílio? Esta PEC muda regras da seguridade social.\n\nPara quem recebe, paga ou vai pedir aposentadoria e auxílios, muda regras da seguridade social na Constituição. Também cria regras de transição entre o modelo atual e o novo.\n\nO que o projeto faz:\n• Muda regras da seguridade social, que reúne aposentadorias, pensões e auxílios\n• Mexe em 8 artigos da Constituição, entre eles os da previdência de servidores e do INSS\n• Cria regras de transição entre as regras atuais e as novas\n• O texto votado foi a PEC 26/2026, que veio do Senado\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 10/12/2026\n📄 PEC 287/2016 (Proposta de Emenda à Constituição)\n📊 Resultado: Destaque aprovado · SIM 356 × 116 NÃO · Abstenção 3\n⚖️ O governo pediu voto SIM\n\nNesta votação, os deputados votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.\n\n💾 Salve para consultar depois\n📤 Envie para quem recebe ou vai pedir aposentadoria\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2119881\n\n#Aposentadoria #Previdência #SeguridadeSocial #PEC #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "camara-2119881-412",
@@ -3862,7 +3879,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-11T04:47:40+00:00"
+      "em": "2026-12-11T12:33:47+00:00"
     }
   ],
   "demo": false
