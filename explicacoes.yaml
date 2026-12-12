@@ -102,3 +102,16 @@
   gancho: Você recebe ou vai pedir aposentadoria ou auxílio? Esta PEC muda os critérios e as contas do governo.
   hashtags: ["#ContasPúblicas", "#Tributos", "#Aposentadoria", "#PEC"]
   publico: quem recebe ou vai pedir aposentadoria
+
+"PL 6155/2026":
+  titulo: "Big techs: projeto cria tributo sobre serviços digitais"
+  resumo: Cria a CIDE-Digital, um tributo cobrado de grandes empresas que ganham com anúncios, vendas online ou dados dos usuários. Também muda outras regras de impostos.
+  detalhes:
+    - Cria a CIDE-Digital, um tributo para grandes empresas da economia digital
+    - Vale para quem ganha com a atenção online, intermedeia vendas ou usa dados
+    - Muda como entram nos impostos as perdas com créditos não pagos (lei de 2022)
+    - Faz outras mudanças nas leis de impostos
+  chamada: "Tributo digital: e quem você elegeu, como votou?"
+  gancho: Você usa redes sociais, apps ou lojas online? Este projeto cria um tributo para as grandes empresas do setor.
+  hashtags: ["#CIDEDigital", "#BigTechs", "#Tributos", "#EconomiaDigital"]
+  publico: quem usa redes sociais e lojas online
