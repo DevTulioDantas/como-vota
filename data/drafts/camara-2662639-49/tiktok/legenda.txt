@@ -1,11 +1,12 @@
-Você usa serviços digitais? Este projeto cria uma nova taxa para grandes empresas de tecnologia.
+Você usa redes sociais, apps ou lojas online? Este projeto cria um tributo para as grandes empresas do setor.
 
-O projeto cria um imposto para grandes empresas de tecnologia que lucram com dados e serviços digitais. A medida também altera regras sobre como bancos tratam prejuízos com dívidas não pagas.
+Cria a CIDE-Digital, um tributo cobrado de grandes empresas que ganham com anúncios, vendas online ou dados dos usuários. Também muda outras regras de impostos.
 
 O que o projeto faz:
-• Cria a CIDE-Digital para empresas que exploram dados e intermediação de serviços online.
-• Define regras para o tratamento contábil de perdas com créditos não recebidos por bancos.
-• Altera pontos gerais da legislação tributária brasileira.
+• Cria a CIDE-Digital, um tributo para grandes empresas da economia digital
+• Vale para quem ganha com a atenção online, intermedeia vendas ou usa dados
+• Muda como entram nos impostos as perdas com créditos não pagos (lei de 2022)
+• Faz outras mudanças nas leis de impostos
 
 👉 Arraste para ver o placar e quem votou como.
 

@@ -1,16 +1,33 @@
 {
   "id": "senado-7128",
   "status": "enviado",
-  "criado_em": "2026-12-12T04:31:57+00:00",
+  "criado_em": "2026-12-12T12:32:59+00:00",
   "formato": "votacao-mapa",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida…",
-    "resumo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de…",
-    "fonte_texto": "ementa",
+    "titulo": "Big techs: projeto cria tributo sobre serviços digitais",
+    "resumo": "Cria a CIDE-Digital, um tributo cobrado de grandes empresas que ganham com anúncios, vendas online ou dados dos usuários. Também muda outras regras de impostos.",
+    "detalhes": [
+      "Cria a CIDE-Digital, um tributo para grandes empresas da economia digital",
+      "Vale para quem ganha com a atenção online, intermedeia vendas ou usa dados",
+      "Muda como entram nos impostos as perdas com créditos não pagos (lei de 2022)",
+      "Faz outras mudanças nas leis de impostos"
+    ],
+    "chamada": "Tributo digital: e quem você elegeu, como votou?",
+    "gancho": "Você usa redes sociais, apps ou lojas online? Este projeto cria um tributo para as grandes empresas do setor.",
+    "hashtags": [
+      "#CIDEDigital",
+      "#BigTechs",
+      "#Tributos",
+      "#EconomiaDigital"
+    ],
+    "publico": "quem usa redes sociais e lojas online",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "DESTAQUE APROVADO",
-    "legenda": "Como votou a bancada do seu estado? Institui a Contribuição de Intervenção no Domínio Econômico devida…\n\nInstitui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de…\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 10/12/2026\n📄 PL 6155/2026 (Projeto de Lei)\n📊 Resultado: Destaque aprovado · SIM 47 × 25 NÃO · Abstenção 0\n➡️ E agora? O projeto segue para a Câmara dos Deputados, que ainda precisa votar.\n\nNesta votação, os senadores votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Você usa redes sociais, apps ou lojas online? Este projeto cria um tributo para as grandes empresas do setor.\n\nCria a CIDE-Digital, um tributo cobrado de grandes empresas que ganham com anúncios, vendas online ou dados dos usuários. Também muda outras regras de impostos.\n\nO que o projeto faz:\n• Cria a CIDE-Digital, um tributo para grandes empresas da economia digital\n• Vale para quem ganha com a atenção online, intermedeia vendas ou usa dados\n• Muda como entram nos impostos as perdas com créditos não pagos (lei de 2022)\n• Faz outras mudanças nas leis de impostos\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 10/12/2026\n📄 PL 6155/2026 (Projeto de Lei)\n📊 Resultado: Destaque aprovado · SIM 47 × 25 NÃO · Abstenção 0\n➡️ E agora? O projeto segue para a Câmara dos Deputados, que ainda precisa votar.\n\nNesta votação, os senadores votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.\n\n💾 Salve para consultar depois\n📤 Envie para quem usa redes sociais e lojas online\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914\n\n#CIDEDigital #BigTechs #Tributos #EconomiaDigital #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "senado-7128",
@@ -686,7 +703,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-12T04:31:59+00:00"
+      "em": "2026-12-12T12:33:01+00:00"
     }
   ],
   "demo": false
