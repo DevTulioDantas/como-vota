@@ -30,14 +30,15 @@
     "camara-2662639-49": "enviado",
     "senado-7124": "enviado",
     "camara-2119881-412": "enviado",
-    "senado-7127": "enviado"
+    "senado-7127": "enviado",
+    "senado-7128": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
       "votacao-classico": 5,
       "votacao-apertado": 3,
-      "votacao-mapa": 4,
+      "votacao-mapa": 5,
       "votacao-pergunta": 4,
       "fria-classico": 3,
       "fria-salve": 3,
