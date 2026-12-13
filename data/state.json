@@ -31,7 +31,8 @@
     "senado-7124": "enviado",
     "camara-2119881-412": "enviado",
     "senado-7127": "enviado",
-    "senado-7128": "enviado"
+    "senado-7128": "enviado",
+    "semana-camara-2026-w50": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -49,7 +50,8 @@
   "voto_da_semana": {
     "camara": [
       "204360",
-      "74273"
+      "74273",
+      "74646"
     ]
   },
   "frias": {

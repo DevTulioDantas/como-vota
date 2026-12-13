@@ -1,0 +1,46 @@
+{
+  "id": "semana-camara-2026-w50",
+  "tipo": "semana",
+  "status": "enviado",
+  "criado_em": "2026-12-13T05:24:23+00:00",
+  "textos": {
+    "legenda": "🗳️ Como Aécio Neves (PSDB-MG) votou essa semana?\n\n• PL 6155/2026 — Big techs: projeto cria tributo sobre serviços digitais: SIM\n• PEC 287/2016 — Aposentadoria e auxílios: PEC muda regras na Constituição: SIM\n\n\"Não votou\" quer dizer que não há registro de voto. Pode ser licença, viagem oficial ou ausência.\nParlamentar escolhido por rodízio automático entre os que participaram das votações da semana.\n\nSalve para conferir depois. 📌\n🔎 Fontes oficiais:\nPL 6155/2026: https://www.camara.leg.br/propostas-legislativas/2662639\nPEC 287/2016: https://www.camara.leg.br/propostas-legislativas/2119881\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+  },
+  "dados": {
+    "casa": "camara",
+    "semana": "SEMANA 50 · 2026",
+    "nome": "Aécio Neves",
+    "partido": "PSDB",
+    "uf": "MG",
+    "iniciais": "AN",
+    "cargo": "Deputado(a) federal",
+    "itens": [
+      {
+        "proposicao": "PL 6155/2026",
+        "tema": "Big techs: projeto cria tributo sobre serviços digitais",
+        "rotulo": "SIM",
+        "classe": "Sim",
+        "resultado": "APROVADA",
+        "data": "2026-12-09",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2662639"
+      },
+      {
+        "proposicao": "PEC 287/2016",
+        "tema": "Aposentadoria e auxílios: PEC muda regras na Constituição",
+        "rotulo": "SIM",
+        "classe": "Sim",
+        "resultado": "APROVADA",
+        "data": "2026-12-10",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2119881"
+      }
+    ],
+    "chave": "74646"
+  },
+  "historico": [
+    {
+      "status": "enviado",
+      "em": "2026-12-13T05:24:26+00:00"
+    }
+  ],
+  "demo": false
+}
