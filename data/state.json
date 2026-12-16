@@ -32,7 +32,9 @@
     "camara-2119881-412": "enviado",
     "senado-7127": "enviado",
     "senado-7128": "enviado",
-    "semana-camara-2026-w50": "enviado"
+    "semana-camara-2026-w50": "enviado",
+    "camara-2660024-26": "enviado",
+    "senado-7129": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -40,11 +42,11 @@
       "votacao-classico": 5,
       "votacao-apertado": 3,
       "votacao-mapa": 5,
-      "votacao-pergunta": 4,
+      "votacao-pergunta": 5,
       "fria-classico": 3,
       "fria-salve": 3,
       "fria-voce-sabia": 2,
-      "votacao-placar-na-capa": 4
+      "votacao-placar-na-capa": 5
     }
   },
   "voto_da_semana": {
