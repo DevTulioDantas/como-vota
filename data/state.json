@@ -34,12 +34,13 @@
     "senado-7128": "enviado",
     "semana-camara-2026-w50": "enviado",
     "camara-2660024-26": "enviado",
-    "senado-7129": "enviado"
+    "senado-7129": "enviado",
+    "camara-2647154-30": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
-      "votacao-classico": 5,
+      "votacao-classico": 6,
       "votacao-apertado": 3,
       "votacao-mapa": 5,
       "votacao-pergunta": 5,
