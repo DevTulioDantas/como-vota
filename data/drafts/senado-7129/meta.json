@@ -1,16 +1,33 @@
 {
   "id": "senado-7129",
   "status": "enviado",
-  "criado_em": "2026-12-16T05:15:08+00:00",
+  "criado_em": "2026-12-16T12:33:18+00:00",
   "formato": "votacao-placar-na-capa",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Tipifica crimes de discriminação contra pessoas expostas…",
-    "resumo": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento…",
-    "fonte_texto": "ementa",
+    "titulo": "Torna crime discriminar políticos, investigados e réus",
+    "resumo": "Cria crimes de discriminação contra pessoas politicamente expostas, investigadas ou rés. Também define o que os bancos devem fazer ao recusar abrir ou manter uma conta ou dar crédito.",
+    "detalhes": [
+      "Crime discriminar pessoa politicamente exposta, quem ocupa cargo público de destaque",
+      "Vale também para quem é investigado em inquérito ou outra apuração penal, civil ou administrativa",
+      "E para quem é réu em processo na Justiça ainda em andamento",
+      "Define o que bancos fazem ao negar conta ou crédito (muda uma lei de 2017)"
+    ],
+    "chamada": "Discriminação e bancos: e quem você elegeu, como votou?",
+    "gancho": "Este projeto cria crimes de discriminação contra políticos, investigados e réus e muda regras dos bancos.",
+    "hashtags": [
+      "#Discriminação",
+      "#Bancos",
+      "#DireitoPenal",
+      "#Senado"
+    ],
+    "publico": "quem quer acompanhar o Congresso",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "SUBSTITUTIVO APROVADO",
-    "legenda": "42 × 30 no Senado: Tipifica crimes de discriminação contra pessoas expostas…\n\nTipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento…\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 15/12/2026\n📄 PL 2720/2023 (Projeto de Lei)\n📊 Resultado: Substitutivo aprovado · SIM 42 × 30 NÃO · Abstenção 0\n➡️ E agora? O projeto segue para a Câmara dos Deputados, que ainda precisa votar.\n\nNesta votação, os senadores votaram uma nova versão do texto, escrita pelo relator (o senador encarregado de analisar o projeto).\nTexto oficial da votação: Votação nominal da Emenda nº 8 (Substitutivo), nos termos do último parecer de Plenário, ao Projeto de Lei nº 2.720, de 2023.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/158351\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Este projeto cria crimes de discriminação contra políticos, investigados e réus e muda regras dos bancos.\n\nCria crimes de discriminação contra pessoas politicamente expostas, investigadas ou rés. Também define o que os bancos devem fazer ao recusar abrir ou manter uma conta ou dar crédito.\n\nO que o projeto faz:\n• Crime discriminar pessoa politicamente exposta, quem ocupa cargo público de destaque\n• Vale também para quem é investigado em inquérito ou outra apuração penal, civil ou administrativa\n• E para quem é réu em processo na Justiça ainda em andamento\n• Define o que bancos fazem ao negar conta ou crédito (muda uma lei de 2017)\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 15/12/2026\n📄 PL 2720/2023 (Projeto de Lei)\n📊 Resultado: Substitutivo aprovado · SIM 42 × 30 NÃO · Abstenção 0\n➡️ E agora? O projeto segue para a Câmara dos Deputados, que ainda precisa votar.\n\nNesta votação, os senadores votaram uma nova versão do texto, escrita pelo relator (o senador encarregado de analisar o projeto).\nTexto oficial da votação: Votação nominal da Emenda nº 8 (Substitutivo), nos termos do último parecer de Plenário, ao Projeto de Lei nº 2.720, de 2023.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/158351\n\n#Discriminação #Bancos #DireitoPenal #Senado #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "senado-7129",
@@ -686,7 +703,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-16T05:15:10+00:00"
+      "em": "2026-12-16T12:33:20+00:00"
     }
   ],
   "demo": false
