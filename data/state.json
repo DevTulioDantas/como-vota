@@ -35,15 +35,17 @@
     "semana-camara-2026-w50": "enviado",
     "camara-2660024-26": "enviado",
     "senado-7129": "enviado",
-    "camara-2647154-30": "enviado"
+    "camara-2647154-30": "enviado",
+    "senado-7133": "enviado",
+    "senado-7136": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
       "votacao-classico": 6,
       "votacao-apertado": 3,
-      "votacao-mapa": 5,
-      "votacao-pergunta": 5,
+      "votacao-mapa": 6,
+      "votacao-pergunta": 6,
       "fria-classico": 3,
       "fria-salve": 3,
       "fria-voce-sabia": 2,
