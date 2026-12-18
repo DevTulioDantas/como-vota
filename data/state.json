@@ -37,19 +37,21 @@
     "senado-7129": "enviado",
     "camara-2647154-30": "enviado",
     "senado-7133": "enviado",
-    "senado-7136": "enviado"
+    "senado-7136": "enviado",
+    "senado-7134": "enviado",
+    "senado-7135": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
-      "votacao-classico": 6,
+      "votacao-classico": 7,
       "votacao-apertado": 3,
       "votacao-mapa": 6,
       "votacao-pergunta": 6,
       "fria-classico": 3,
       "fria-salve": 3,
       "fria-voce-sabia": 2,
-      "votacao-placar-na-capa": 5
+      "votacao-placar-na-capa": 6
     }
   },
   "voto_da_semana": {
