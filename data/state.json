@@ -39,13 +39,14 @@
     "senado-7133": "enviado",
     "senado-7136": "enviado",
     "senado-7134": "enviado",
-    "senado-7135": "enviado"
+    "senado-7135": "enviado",
+    "senado-7132": "enviado"
   },
   "instagram": {},
   "formatos": {
     "uso": {
       "votacao-classico": 7,
-      "votacao-apertado": 3,
+      "votacao-apertado": 4,
       "votacao-mapa": 6,
       "votacao-pergunta": 6,
       "fria-classico": 3,
