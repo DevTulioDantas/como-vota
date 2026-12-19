@@ -1,0 +1,46 @@
+{
+  "id": "semana-camara-2026-w51",
+  "tipo": "semana",
+  "status": "enviado",
+  "criado_em": "2026-12-19T17:56:53+00:00",
+  "textos": {
+    "legenda": "🗳️ Como Pedro Westphalen (PP-RS) votou essa semana?\n\n• PLP 321/2026 — Reciclagem: muda imposto na venda de recicláveis: SIM\n• MPV 1393/2026 — Desenrola Brasil 3.0: NÃO\n\n\"Não votou\" quer dizer que não há registro de voto. Pode ser licença, viagem oficial ou ausência.\nParlamentar escolhido por rodízio automático entre os que participaram das votações da semana.\n\nSalve para conferir depois. 📌\n🔎 Fontes oficiais:\nPLP 321/2026: https://www.camara.leg.br/propostas-legislativas/2660024\nMPV 1393/2026: https://www.camara.leg.br/propostas-legislativas/2647154\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+  },
+  "dados": {
+    "casa": "camara",
+    "semana": "SEMANA 51 · 2026",
+    "nome": "Pedro Westphalen",
+    "partido": "PP",
+    "uf": "RS",
+    "iniciais": "PW",
+    "cargo": "Deputado(a) federal",
+    "itens": [
+      {
+        "proposicao": "PLP 321/2026",
+        "tema": "Reciclagem: muda imposto na venda de recicláveis",
+        "rotulo": "SIM",
+        "classe": "Sim",
+        "resultado": "APROVADA",
+        "data": "2026-12-15",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2660024"
+      },
+      {
+        "proposicao": "MPV 1393/2026",
+        "tema": "Desenrola Brasil 3.0",
+        "rotulo": "NÃO",
+        "classe": "Não",
+        "resultado": "APROVADA",
+        "data": "2026-12-15",
+        "url_fonte": "https://www.camara.leg.br/propostas-legislativas/2647154"
+      }
+    ],
+    "chave": "204406"
+  },
+  "historico": [
+    {
+      "status": "enviado",
+      "em": "2026-12-19T17:56:56+00:00"
+    }
+  ],
+  "demo": false
+}
