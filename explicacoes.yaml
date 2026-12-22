@@ -154,3 +154,55 @@
   gancho: Você tem dívidas em atraso? Esta medida trata de um novo programa para renegociar dívidas.
   hashtags: ["#Desenrola", "#Dívidas", "#Crédito", "#Renegociação"]
   publico: quem tem dívidas em atraso
+
+"PLP 45/2026":
+  titulo: "Filantrópicas: imposto na reforma tributária"
+  resumo: Para quem usa ou trabalha em entidades filantrópicas, como escolas, hospitais e obras sociais, trata dos impostos delas na reforma tributária. Garante que continuem com imunidade, ou seja, sem pagar certos impostos.
+  detalhes:
+    - Garante a imunidade de impostos das entidades filantrópicas na reforma tributária
+    - Vale para as que atuam em educação, saúde e assistência social
+    - Inclui obras sociais e beneficentes ligadas a igrejas e religiões
+    - Busca evitar aumento grande de impostos para essas entidades
+  chamada: "Filantrópicas e impostos: e quem você elegeu, como votou?"
+  gancho: Você usa ou trabalha numa entidade filantrópica? Este projeto trata dos impostos delas na reforma tributária.
+  hashtags: ["#ReformaTributária", "#Filantropia", "#TerceiroSetor", "#Impostos"]
+  publico: quem trabalha em entidade filantrópica
+
+"PLP 342/2026":
+  titulo: "Produtor rural: imposto cobrado mais adiante"
+  resumo: Para quem produz no campo, na pesca ou na floresta, muda quando se cobram os novos impostos da reforma tributária (IBS e CBS) na venda de produtos sem processamento. O imposto passa a ser cobrado numa etapa seguinte.
+  detalhes:
+    - Adia a cobrança do IBS e da CBS para uma etapa seguinte da venda (diferimento)
+    - Vale para produtos agropecuários, da pesca, da criação de peixes e florestais
+    - Vale para produtos in natura, sem processamento, vendidos entre empresas
+    - Garante ao vendedor manter os créditos de imposto nessas vendas
+  chamada: "Imposto no campo: e quem você elegeu, como votou?"
+  gancho: Você produz no campo, na pesca ou na floresta? Este projeto muda quando o imposto é cobrado na venda.
+  hashtags: ["#ReformaTributária", "#Agro", "#IBS", "#CBS", "#Pesca"]
+  publico: quem trabalha no campo ou na pesca
+
+"PLP 150/2022":
+  titulo: "Bioeconomia: cria uma política nacional"
+  resumo: Cria a Política Nacional de Bioeconomia, um conjunto de regras do país para a economia ligada à natureza e aos recursos biológicos. Também muda várias leis, entre elas a das compras do governo.
+  detalhes:
+    - Cria a Política Nacional de Bioeconomia
+    - Muda a Lei de Licitações, que define como o governo compra e contrata
+    - Muda outras duas leis, uma de 2001 e outra de 2009
+    - Muda três leis complementares de 2007 e 2009
+  chamada: "Bioeconomia: e quem você elegeu, como votou?"
+  gancho: Este projeto cria uma política nacional para a bioeconomia e muda a lei das compras do governo.
+  hashtags: ["#Bioeconomia", "#MeioAmbiente", "#Sustentabilidade", "#Licitações"]
+  publico: quem quer acompanhar o Congresso
+
+"PL 4675/2025":
+  titulo: "Grandes plataformas digitais: novas regras no Cade"
+  resumo: Para quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.
+  detalhes:
+    - Define como o Cade aponta empresas digitais com peso grande no mercado
+    - Permite criar obrigações especiais para essas empresas
+    - Cria no Cade uma área para concorrência e defesa do consumidor no digital
+    - Muda a lei de 2011 que organiza o Cade e a defesa da concorrência
+  chamada: "Plataformas digitais: e quem você elegeu, como votou?"
+  gancho: Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.
+  hashtags: ["#MercadosDigitais", "#Cade", "#Concorrência", "#DefesaDoConsumidor"]
+  publico: quem usa aplicativos e serviços digitais
