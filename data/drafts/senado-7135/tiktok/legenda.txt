@@ -1,6 +1,12 @@
-🗳️ Institui a Política Nacional de Bioeconomia
+Este projeto cria uma política nacional para a bioeconomia e muda a lei das compras do governo.
 
-Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos),…
+Cria a Política Nacional de Bioeconomia, um conjunto de regras do país para a economia ligada à natureza e aos recursos biológicos. Também muda várias leis, entre elas a das compras do governo.
+
+O que o projeto faz:
+• Cria a Política Nacional de Bioeconomia
+• Muda a Lei de Licitações, que define como o governo compra e contrata
+• Muda outras duas leis, uma de 2001 e outra de 2009
+• Muda três leis complementares de 2007 e 2009
 
 👉 Arraste para ver o placar e quem votou como.
 
@@ -8,12 +14,6 @@ Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 1
 📄 PLP 150/2022 (Projeto de Lei Complementar)
 📊 Resultado: Aprovada · SIM 53 × 0 NÃO · Abstenção 0
 📏 Para aprovar, precisava de 41 votos SIM (mais da metade dos 81 senadores). Conseguiu.
-➡️ E agora? O projeto vai para o presidente da República, que pode aprovar (sancionar) ou barrar (vetar).
-
-Texto oficial da votação: Votação nominal do Projeto de Lei Complementar nº 150, de 2022.
-
-💾 Salve para consultar depois
-📤 Envie para quem quer acompanhar o Congresso
-💬 Comente: essa votação muda algo para você?…
+➡️ E agora? O projeto vai para o presidente da República, que pode aprovar (sancionar) ou barrar (vetar).…
 
 #ComoVotaDeputado #CongressoNacional #Política #CâmaraDosDeputados #SenadoFederal

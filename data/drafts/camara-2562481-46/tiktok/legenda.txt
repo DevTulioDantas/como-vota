@@ -1,11 +1,12 @@
-Usa serviços digitais? Este projeto cria regras para grandes empresas de tecnologia e um novo órgão fiscalizador.
+Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.
 
-O projeto cria normas para empresas de tecnologia com grande impacto na economia. O objetivo é definir obrigações específicas para esses negócios e criar um órgão para fiscalizá-los.
+Para quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.
 
 O que o projeto faz:
-• Define critérios para identificar empresas digitais de grande relevância sistêmica.
-• Estabelece obrigações especiais que essas empresas deverão cumprir.
-• Cria a Superintendência de Mercados Digitais dentro do CADE para fiscalizar o setor.
+• Define como o Cade aponta empresas digitais com peso grande no mercado
+• Permite criar obrigações especiais para essas empresas
+• Cria no Cade uma área para concorrência e defesa do consumidor no digital
+• Muda a lei de 2011 que organiza o Cade e a defesa da concorrência
 
 👉 Arraste para ver o placar e quem votou como.
 

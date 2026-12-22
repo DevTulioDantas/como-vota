@@ -1,16 +1,33 @@
 {
   "id": "senado-7132",
   "status": "enviado",
-  "criado_em": "2026-12-19T16:05:54+00:00",
+  "criado_em": "2026-12-22T12:33:35+00:00",
   "formato": "votacao-apertado",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Designação de agentes econômicos de relevância sistêmica em mercados…",
-    "resumo": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de…",
-    "fonte_texto": "ementa",
+    "titulo": "Grandes plataformas digitais: novas regras no Cade",
+    "resumo": "Para quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.",
+    "detalhes": [
+      "Define como o Cade aponta empresas digitais com peso grande no mercado",
+      "Permite criar obrigações especiais para essas empresas",
+      "Cria no Cade uma área para concorrência e defesa do consumidor no digital",
+      "Muda a lei de 2011 que organiza o Cade e a defesa da concorrência"
+    ],
+    "chamada": "Plataformas digitais: e quem você elegeu, como votou?",
+    "gancho": "Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.",
+    "hashtags": [
+      "#MercadosDigitais",
+      "#Cade",
+      "#Concorrência",
+      "#DefesaDoConsumidor"
+    ],
+    "publico": "quem usa aplicativos e serviços digitais",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "DESTAQUE APROVADO",
-    "legenda": "Decidido por 5 votos no Senado: Designação de agentes econômicos de relevância sistêmica em mercados…\n\nAltera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de…\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 16/12/2026\n📄 PL 4675/2025 (Projeto de Lei)\n📊 Resultado: Destaque aprovado · SIM 39 × 34 NÃO · Abstenção 0\n➡️ E agora? O projeto vai para o presidente da República, que pode aprovar (sancionar) ou barrar (vetar).\n\nNesta votação, os senadores votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176925\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.\n\nPara quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.\n\nO que o projeto faz:\n• Define como o Cade aponta empresas digitais com peso grande no mercado\n• Permite criar obrigações especiais para essas empresas\n• Cria no Cade uma área para concorrência e defesa do consumidor no digital\n• Muda a lei de 2011 que organiza o Cade e a defesa da concorrência\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 16/12/2026\n📄 PL 4675/2025 (Projeto de Lei)\n📊 Resultado: Destaque aprovado · SIM 39 × 34 NÃO · Abstenção 0\n➡️ E agora? O projeto vai para o presidente da República, que pode aprovar (sancionar) ou barrar (vetar).\n\nNesta votação, os senadores votaram um trecho do projeto separado do resto. Isso se chama destaque.\nTexto oficial da votação: Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.\n\n💾 Salve para consultar depois\n📤 Envie para quem usa aplicativos e serviços digitais\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176925\n\n#MercadosDigitais #Cade #Concorrência #DefesaDoConsumidor #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "senado-7132",
@@ -686,7 +703,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-19T16:05:57+00:00"
+      "em": "2026-12-22T12:33:37+00:00"
     }
   ],
   "demo": false

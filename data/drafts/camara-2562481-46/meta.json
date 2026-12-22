@@ -1,32 +1,33 @@
 {
   "id": "camara-2562481-46",
   "status": "enviado",
-  "criado_em": "2026-12-06T19:30:55+00:00",
+  "criado_em": "2026-12-22T12:33:19+00:00",
   "formato": "votacao-classico",
   "alertas": [
-    "a explicação foi escrita pela IA: confira se está correta e neutra"
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
   ],
   "textos": {
-    "titulo": "Mercados digitais: novas regras para grandes empresas",
-    "resumo": "O projeto cria normas para empresas de tecnologia com grande impacto na economia. O objetivo é definir obrigações específicas para esses negócios e criar um órgão para fiscalizá-los.",
+    "titulo": "Grandes plataformas digitais: novas regras no Cade",
+    "resumo": "Para quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.",
     "detalhes": [
-      "Define critérios para identificar empresas digitais de grande relevância sistêmica.",
-      "Estabelece obrigações especiais que essas empresas deverão cumprir.",
-      "Cria a Superintendência de Mercados Digitais dentro do CADE para fiscalizar o setor."
+      "Define como o Cade aponta empresas digitais com peso grande no mercado",
+      "Permite criar obrigações especiais para essas empresas",
+      "Cria no Cade uma área para concorrência e defesa do consumidor no digital",
+      "Muda a lei de 2011 que organiza o Cade e a defesa da concorrência"
     ],
-    "chamada": "Mercados digitais: e o deputado que você elegeu, como votou?",
-    "gancho": "Usa serviços digitais? Este projeto cria regras para grandes empresas de tecnologia e um novo órgão fiscalizador.",
+    "chamada": "Plataformas digitais: e quem você elegeu, como votou?",
+    "gancho": "Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.",
     "hashtags": [
-      "#MercadoDigital",
-      "#Tecnologia",
-      "#CADE",
-      "#CongressoNacional"
+      "#MercadosDigitais",
+      "#Cade",
+      "#Concorrência",
+      "#DefesaDoConsumidor"
     ],
-    "publico": "quem usa serviços digitais",
-    "fonte_texto": "ia",
+    "publico": "quem usa aplicativos e serviços digitais",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "SUBSTITUTIVO APROVADO",
-    "legenda": "Usa serviços digitais? Este projeto cria regras para grandes empresas de tecnologia e um novo órgão fiscalizador.\n\nO projeto cria normas para empresas de tecnologia com grande impacto na economia. O objetivo é definir obrigações específicas para esses negócios e criar um órgão para fiscalizá-los.\n\nO que o projeto faz:\n• Define critérios para identificar empresas digitais de grande relevância sistêmica.\n• Estabelece obrigações especiais que essas empresas deverão cumprir.\n• Cria a Superintendência de Mercados Digitais dentro do CADE para fiscalizar o setor.\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 03/12/2026\n📄 PL 4675/2025 (Projeto de Lei)\n📊 Resultado: Substitutivo aprovado · SIM 311 × 160 NÃO · Abstenção 2\n⚖️ O governo pediu voto SIM\n\nNesta votação, os deputados votaram uma nova versão do texto, escrita pelo relator (o deputado encarregado de analisar o projeto).\nTexto oficial da votação: Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.\n\n💾 Salve para consultar depois\n📤 Envie para quem usa serviços digitais\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2562481\n\n#MercadoDigital #Tecnologia #CADE #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Você usa aplicativos e serviços digitais? Este projeto cria regras para grandes empresas desse mercado.\n\nPara quem usa aplicativos e serviços digitais, cria regras para grandes empresas desses mercados. O Cade, órgão que protege a concorrência, poderá impor obrigações especiais a elas.\n\nO que o projeto faz:\n• Define como o Cade aponta empresas digitais com peso grande no mercado\n• Permite criar obrigações especiais para essas empresas\n• Cria no Cade uma área para concorrência e defesa do consumidor no digital\n• Muda a lei de 2011 que organiza o Cade e a defesa da concorrência\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 03/12/2026\n📄 PL 4675/2025 (Projeto de Lei)\n📊 Resultado: Substitutivo aprovado · SIM 311 × 160 NÃO · Abstenção 2\n⚖️ O governo pediu voto SIM\n\nNesta votação, os deputados votaram uma nova versão do texto, escrita pelo relator (o deputado encarregado de analisar o projeto).\nTexto oficial da votação: Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.\n\n💾 Salve para consultar depois\n📤 Envie para quem usa aplicativos e serviços digitais\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2562481\n\n#MercadosDigitais #Cade #Concorrência #DefesaDoConsumidor #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "camara-2562481-46",
@@ -3862,7 +3863,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-06T19:30:57+00:00"
+      "em": "2026-12-22T12:33:21+00:00"
     }
   ],
   "demo": false

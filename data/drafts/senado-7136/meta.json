@@ -1,16 +1,34 @@
 {
   "id": "senado-7136",
   "status": "enviado",
-  "criado_em": "2026-12-17T17:24:11+00:00",
+  "criado_em": "2026-12-22T12:33:28+00:00",
   "formato": "votacao-pergunta",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Estende o diferimento do Imposto sobre Bens e Serviços (IBS)…",
-    "resumo": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos…",
-    "fonte_texto": "ementa",
+    "titulo": "Produtor rural: imposto cobrado mais adiante",
+    "resumo": "Para quem produz no campo, na pesca ou na floresta, muda quando se cobram os novos impostos da reforma tributária (IBS e CBS) na venda de produtos sem processamento. O imposto passa a ser cobrado numa etapa seguinte.",
+    "detalhes": [
+      "Adia a cobrança do IBS e da CBS para uma etapa seguinte da venda (diferimento)",
+      "Vale para produtos agropecuários, da pesca, da criação de peixes e florestais",
+      "Vale para produtos in natura, sem processamento, vendidos entre empresas",
+      "Garante ao vendedor manter os créditos de imposto nessas vendas"
+    ],
+    "chamada": "Imposto no campo: e quem você elegeu, como votou?",
+    "gancho": "Você produz no campo, na pesca ou na floresta? Este projeto muda quando o imposto é cobrado na venda.",
+    "hashtags": [
+      "#ReformaTributária",
+      "#Agro",
+      "#IBS",
+      "#CBS",
+      "#Pesca"
+    ],
+    "publico": "quem trabalha no campo ou na pesca",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "APROVADA",
-    "legenda": "Como votaram os senadores? Estende o diferimento do Imposto sobre Bens e Serviços (IBS)…\n\nAltera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos…\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 16/12/2026\n📄 PLP 342/2026 (Projeto de Lei Complementar)\n📊 Resultado: Aprovada · SIM 48 × 8 NÃO · Abstenção 0\n📏 Para aprovar, precisava de 41 votos SIM (mais da metade dos 81 senadores). Conseguiu.\n\nTexto oficial da votação: Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176875\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Você produz no campo, na pesca ou na floresta? Este projeto muda quando o imposto é cobrado na venda.\n\nPara quem produz no campo, na pesca ou na floresta, muda quando se cobram os novos impostos da reforma tributária (IBS e CBS) na venda de produtos sem processamento. O imposto passa a ser cobrado numa etapa seguinte.\n\nO que o projeto faz:\n• Adia a cobrança do IBS e da CBS para uma etapa seguinte da venda (diferimento)\n• Vale para produtos agropecuários, da pesca, da criação de peixes e florestais\n• Vale para produtos in natura, sem processamento, vendidos entre empresas\n• Garante ao vendedor manter os créditos de imposto nessas vendas\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Senado Federal · 16/12/2026\n📄 PLP 342/2026 (Projeto de Lei Complementar)\n📊 Resultado: Aprovada · SIM 48 × 8 NÃO · Abstenção 0\n📏 Para aprovar, precisava de 41 votos SIM (mais da metade dos 81 senadores). Conseguiu.\n➡️ E agora? O projeto segue para a Câmara dos Deputados, que ainda precisa votar.\n\nTexto oficial da votação: Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer.\n\n💾 Salve para consultar depois\n📤 Envie para quem trabalha no campo ou na pesca\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada senador está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www25.senado.leg.br/web/atividade/materias/-/materia/176875\n\n#ReformaTributária #Agro #IBS #CBS #Pesca #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "senado-7136",
@@ -516,7 +534,7 @@
         "partido": "MDB",
         "uf": "AL",
         "voto": "Outro",
-        "voto_original": "Não Compareceu",
+        "voto_original": "Atividade parlamentar",
         "id": "70"
       },
       {
@@ -675,15 +693,18 @@
     "orientacoes": {},
     "orientacao_governo": null,
     "secreta": false,
-    "totais_oficiais": {},
+    "totais_oficiais": {
+      "Sim": 48,
+      "Não": 8
+    },
     "apelido": "",
     "fonte_apelido": "",
-    "andamento": ""
+    "andamento": "A matéria vai à Câmara dos Deputados."
   },
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-17T17:24:13+00:00"
+      "em": "2026-12-22T12:33:30+00:00"
     }
   ],
   "demo": false
