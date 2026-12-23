@@ -1,16 +1,33 @@
 {
   "id": "camara-2579088-28",
   "status": "enviado",
-  "criado_em": "2026-12-22T18:17:59+00:00",
+  "criado_em": "2026-12-23T12:33:14+00:00",
   "formato": "votacao-mapa",
-  "alertas": [],
+  "alertas": [
+    "a explicação foi escrita por um agente (explicacoes.yaml): confira se está correta e neutra"
+  ],
   "textos": {
-    "titulo": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024…",
-    "resumo": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
-    "fonte_texto": "ementa",
+    "titulo": "Emendas parlamentares: muda a lei que dá as regras",
+    "resumo": "Mexe no dinheiro do Orçamento que deputados e senadores indicam para obras e serviços. Muda a lei de 2024 que define como essas emendas são propostas e pagas.",
+    "detalhes": [
+      "Emenda parlamentar: parte do Orçamento que deputados e senadores indicam",
+      "Muda as regras de como essas emendas são propostas",
+      "Muda as regras de como o dinheiro das emendas é usado",
+      "Altera a Lei Complementar 210, de novembro de 2024, e traz outras regras"
+    ],
+    "chamada": "Emendas parlamentares: e quem você elegeu, como votou?",
+    "gancho": "Sabe o dinheiro do Orçamento que deputados e senadores indicam? Este projeto muda as regras dessas emendas.",
+    "hashtags": [
+      "#EmendasParlamentares",
+      "#Orçamento",
+      "#DinheiroPúblico",
+      "#Congresso"
+    ],
+    "publico": "quem quer acompanhar o Congresso",
+    "fonte_texto": "explicacoes.yaml",
     "resultado": "APROVADA",
     "carimbo": "SUBSTITUTIVO APROVADO",
-    "legenda": "Como votou a bancada do seu estado? Altera a Lei Complementar n.º 210, de 25 de novembro de 2024…\n\nAltera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 21/12/2026\n📄 PLP 226/2025 (Projeto de Lei Complementar)\n📊 Resultado: Substitutivo aprovado · SIM 385 × 6 NÃO · Abstenção 1\n🔎 Votaram NÃO (6): Fábio Teruel (MDB-SP), Adriana Ventura (NOVO-SP), Gilson Marques (NOVO-SC), Luiz Lima (NOVO-RJ), Marcel van Hattem (NOVO-RS), Ricardo Salles (NOVO-SP)\n\nNesta votação, os deputados votaram uma nova versão do texto, escrita pelo relator (o deputado encarregado de analisar o projeto).\nTexto oficial da votação: Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2579088\n\n#ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
+    "legenda": "Sabe o dinheiro do Orçamento que deputados e senadores indicam? Este projeto muda as regras dessas emendas.\n\nMexe no dinheiro do Orçamento que deputados e senadores indicam para obras e serviços. Muda a lei de 2024 que define como essas emendas são propostas e pagas.\n\nO que o projeto faz:\n• Emenda parlamentar: parte do Orçamento que deputados e senadores indicam\n• Muda as regras de como essas emendas são propostas\n• Muda as regras de como o dinheiro das emendas é usado\n• Altera a Lei Complementar 210, de novembro de 2024, e traz outras regras\n\n👉 Arraste para ver o placar e quem votou como.\n\n📍 Câmara dos Deputados · 21/12/2026\n📄 PLP 226/2025 (Projeto de Lei Complementar)\n📊 Resultado: Substitutivo aprovado · SIM 385 × 6 NÃO · Abstenção 1\n🔎 Votaram NÃO (6): Fábio Teruel (MDB-SP), Adriana Ventura (NOVO-SP), Gilson Marques (NOVO-SC), Luiz Lima (NOVO-RJ), Marcel van Hattem (NOVO-RS), Ricardo Salles (NOVO-SP)\n\nNesta votação, os deputados votaram uma nova versão do texto, escrita pelo relator (o deputado encarregado de analisar o projeto).\nTexto oficial da votação: Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.\n\n💾 Salve para consultar depois\n📤 Envie para quem quer acompanhar o Congresso\n💬 Comente: essa votação muda algo para você?\n\nO voto de cada deputado está na fonte oficial abaixo.\n🔎 Fonte oficial: https://www.camara.leg.br/propostas-legislativas/2579088\n\n#EmendasParlamentares #Orçamento #DinheiroPúblico #Congresso #ComoVotaDeputado #VotoAberto #CongressoNacional #Transparência"
   },
   "votacao": {
     "id": "camara-2579088-28",
@@ -3198,7 +3215,7 @@
   "historico": [
     {
       "status": "enviado",
-      "em": "2026-12-22T18:18:02+00:00"
+      "em": "2026-12-23T12:33:17+00:00"
     }
   ],
   "demo": false
