@@ -42,7 +42,8 @@
     "senado-7135": "enviado",
     "senado-7132": "enviado",
     "semana-camara-2026-w51": "enviado",
-    "camara-2579088-28": "enviado"
+    "camara-2579088-28": "enviado",
+    "fria-05-veto": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -53,7 +54,7 @@
       "votacao-pergunta": 6,
       "fria-classico": 3,
       "fria-salve": 3,
-      "fria-voce-sabia": 2,
+      "fria-voce-sabia": 3,
       "votacao-placar-na-capa": 6
     }
   },
@@ -70,7 +71,8 @@
       "fria-01-o-que-e-uma-pec",
       "fria-02-pl-plp-pec-mp",
       "fria-03-medida-provisoria",
-      "fria-04-votacao-nominal-simbolica"
+      "fria-04-votacao-nominal-simbolica",
+      "fria-05-veto"
     ],
     "ufs_feitas": [
       "AC",
@@ -79,6 +81,6 @@
       "AP"
     ],
     "reposts": {},
-    "ultima_fonte": "bancada"
+    "ultima_fonte": "explicador"
   }
 }
