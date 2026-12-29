@@ -1,0 +1,269 @@
+{
+  "id": "fria-bancada-ba-20261229",
+  "tipo": "fria",
+  "fonte_tipo": "bancada",
+  "status": "enviado",
+  "formato": "fria-classico",
+  "base_id": "fria-bancada-ba-20261229",
+  "criado_em": "2026-12-29T19:10:20+00:00",
+  "textos": {
+    "titulo": "Quem representa Bahia na Câmara",
+    "legenda": "📌 Quem representa Bahia na Câmara\n\nConheça os 39 deputados federais em exercício que representam Bahia e veja de quais partidos eles são.\n\nPartido atual de cada deputado, que pode ser diferente do partido pelo qual foi eleito.\n\nArraste para o lado e salve para consultar depois.\n🔎 Fonte: Câmara dos Deputados · Dados Abertos (em exercício em 29/12/2026)\n\n#ComoVotaDeputado #EntendaOCongresso #CongressoNacional #Transparência"
+  },
+  "item": {
+    "id": "fria-bancada-ba-20261229",
+    "fonte_tipo": "bancada",
+    "serie": "Bancada do Estado",
+    "titulo": "Quem representa Bahia na Câmara",
+    "resumo": "Conheça os 39 deputados federais em exercício que representam Bahia e veja de quais partidos eles são.",
+    "fonte": "Câmara dos Deputados · Dados Abertos (em exercício em 29/12/2026)",
+    "nota": "Partido atual de cada deputado, que pode ser diferente do partido pelo qual foi eleito.",
+    "slides": [
+      {
+        "tipo": "numero",
+        "numero": "39",
+        "rotulo": "deputados federais em exercício",
+        "texto": "Bahia tem hoje 39 representantes na Câmara dos Deputados, de 13 partidos diferentes."
+      },
+      {
+        "tipo": "partidos",
+        "titulo": "Por partido",
+        "linhas": [
+          {
+            "partido": "PT",
+            "total": 7
+          },
+          {
+            "partido": "PSD",
+            "total": 6
+          },
+          {
+            "partido": "UNIÃO",
+            "total": 6
+          },
+          {
+            "partido": "REPUBLICANOS",
+            "total": 5
+          },
+          {
+            "partido": "PL",
+            "total": 3
+          },
+          {
+            "partido": "PCdoB",
+            "total": 2
+          },
+          {
+            "partido": "PODE",
+            "total": 2
+          },
+          {
+            "partido": "PP",
+            "total": 2
+          },
+          {
+            "partido": "PSB",
+            "total": 2
+          },
+          {
+            "partido": "MDB",
+            "total": 1
+          },
+          {
+            "partido": "PDT",
+            "total": 1
+          },
+          {
+            "partido": "PSDB",
+            "total": 1
+          },
+          {
+            "partido": "Outros (1)",
+            "total": 1
+          }
+        ]
+      },
+      {
+        "tipo": "lista",
+        "titulo": "Os deputados (1/3)",
+        "linhas": [
+          {
+            "nome": "Adolfo Viana",
+            "detalhe": "PSDB"
+          },
+          {
+            "nome": "Afonso Florence",
+            "detalhe": "PT"
+          },
+          {
+            "nome": "Alice Portugal",
+            "detalhe": "PCdoB"
+          },
+          {
+            "nome": "Antonio Brito",
+            "detalhe": "PSD"
+          },
+          {
+            "nome": "Arthur Oliveira Maia",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "Bacelar",
+            "detalhe": "PV"
+          },
+          {
+            "nome": "Capitão Alden",
+            "detalhe": "PL"
+          },
+          {
+            "nome": "Charles Fernandes",
+            "detalhe": "PSD"
+          },
+          {
+            "nome": "Claudio Cajado",
+            "detalhe": "PP"
+          },
+          {
+            "nome": "Dal Barreto",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "Daniel Almeida",
+            "detalhe": "PCdoB"
+          },
+          {
+            "nome": "Diego Coronel",
+            "detalhe": "REPUBLICANOS"
+          },
+          {
+            "nome": "Elmar Nascimento",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "Félix Mendonça Júnior",
+            "detalhe": "PDT"
+          },
+          {
+            "nome": "Gabriel Nunes",
+            "detalhe": "PSD"
+          },
+          {
+            "nome": "Ivoneide Caetano",
+            "detalhe": "PT"
+          }
+        ]
+      },
+      {
+        "tipo": "lista",
+        "titulo": "Os deputados (2/3)",
+        "linhas": [
+          {
+            "nome": "Jorge Solla",
+            "detalhe": "PT"
+          },
+          {
+            "nome": "Joseildo Ramos",
+            "detalhe": "PT"
+          },
+          {
+            "nome": "José Rocha",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "João Carlos Bacelar",
+            "detalhe": "PL"
+          },
+          {
+            "nome": "João Leão",
+            "detalhe": "PP"
+          },
+          {
+            "nome": "Leo Prates",
+            "detalhe": "REPUBLICANOS"
+          },
+          {
+            "nome": "Leur Lomanto Júnior",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "Lídice da Mata",
+            "detalhe": "PSB"
+          },
+          {
+            "nome": "Marcelo Nilo",
+            "detalhe": "REPUBLICANOS"
+          },
+          {
+            "nome": "Márcio Marinho",
+            "detalhe": "REPUBLICANOS"
+          },
+          {
+            "nome": "Mário Negromonte Jr.",
+            "detalhe": "PSB"
+          },
+          {
+            "nome": "Neto Carletto",
+            "detalhe": "PODE"
+          },
+          {
+            "nome": "Pastor Sargento Isidório",
+            "detalhe": "PODE"
+          },
+          {
+            "nome": "Paulo Azi",
+            "detalhe": "UNIÃO"
+          },
+          {
+            "nome": "Paulo Magalhães",
+            "detalhe": "PSD"
+          },
+          {
+            "nome": "Raimundo Costa",
+            "detalhe": "PSD"
+          }
+        ]
+      },
+      {
+        "tipo": "lista",
+        "titulo": "Os deputados (3/3)",
+        "linhas": [
+          {
+            "nome": "Ricardo Maia",
+            "detalhe": "MDB"
+          },
+          {
+            "nome": "Roberta Roma",
+            "detalhe": "PL"
+          },
+          {
+            "nome": "Rogéria Santos",
+            "detalhe": "REPUBLICANOS"
+          },
+          {
+            "nome": "Sérgio Brito",
+            "detalhe": "PSD"
+          },
+          {
+            "nome": "Valmir Assunção",
+            "detalhe": "PT"
+          },
+          {
+            "nome": "Waldenor Pereira",
+            "detalhe": "PT"
+          },
+          {
+            "nome": "Zé Neto",
+            "detalhe": "PT"
+          }
+        ]
+      }
+    ]
+  },
+  "historico": [
+    {
+      "status": "enviado",
+      "em": "2026-12-29T19:10:23+00:00"
+    }
+  ],
+  "demo": false
+}

@@ -43,7 +43,8 @@
     "senado-7132": "enviado",
     "semana-camara-2026-w51": "enviado",
     "camara-2579088-28": "enviado",
-    "fria-05-veto": "enviado"
+    "fria-05-veto": "enviado",
+    "fria-bancada-ba-20261229": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -52,7 +53,7 @@
       "votacao-apertado": 4,
       "votacao-mapa": 7,
       "votacao-pergunta": 6,
-      "fria-classico": 3,
+      "fria-classico": 4,
       "fria-salve": 3,
       "fria-voce-sabia": 3,
       "votacao-placar-na-capa": 6
@@ -78,9 +79,10 @@
       "AC",
       "AL",
       "AM",
-      "AP"
+      "AP",
+      "BA"
     ],
     "reposts": {},
-    "ultima_fonte": "explicador"
+    "ultima_fonte": "bancada"
   }
 }
