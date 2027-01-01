@@ -44,7 +44,8 @@
     "semana-camara-2026-w51": "enviado",
     "camara-2579088-28": "enviado",
     "fria-05-veto": "enviado",
-    "fria-bancada-ba-20261229": "enviado"
+    "fria-bancada-ba-20261229": "enviado",
+    "fria-06-deputados-por-estado": "enviado"
   },
   "instagram": {},
   "formatos": {
@@ -54,7 +55,7 @@
       "votacao-mapa": 7,
       "votacao-pergunta": 6,
       "fria-classico": 4,
-      "fria-salve": 3,
+      "fria-salve": 4,
       "fria-voce-sabia": 3,
       "votacao-placar-na-capa": 6
     }
@@ -73,7 +74,8 @@
       "fria-02-pl-plp-pec-mp",
       "fria-03-medida-provisoria",
       "fria-04-votacao-nominal-simbolica",
-      "fria-05-veto"
+      "fria-05-veto",
+      "fria-06-deputados-por-estado"
     ],
     "ufs_feitas": [
       "AC",
@@ -83,6 +85,6 @@
       "BA"
     ],
     "reposts": {},
-    "ultima_fonte": "bancada"
+    "ultima_fonte": "explicador"
   }
 }
